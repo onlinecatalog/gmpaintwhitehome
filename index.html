@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malik Imtiaz Paint House &amp; Hardware Store — GM Paint • White Home (Tanda)</title>
+  <meta name="description" content="Malik Imtiaz Paint House & Hardware Store, Surkhpur Road / Chhamb Road Tanda Gujrat — GM Paints, White Home, Bright One, Rs. 7,000 Weather Sheet (5-Year Warranty), Free Color Scheme & Pro Painters." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="swatch-strip"></div>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <div class="brand-pill">
+          <span class="brand-dots">
+            <span style="background:#e11d48;"></span>
+            <span style="background:#f59e0b;"></span>
+            <span style="background:#10b981;"></span>
+            <span style="background:#2563eb;"></span>
+          </span>
+          <span id="shop-subtitle">GM Paints • White Home • Bright One</span>
+        </div>
+        <h1 class="brand-title" id="shop-name">MALIK IMTIAZ PAINT HOUSE</h1>
+        <div class="brand-urdu urdu-text" id="shop-urdu-name">ملک امتیاز پینٹ ہاؤس اینڈ ہارڈویئر سٹور</div>
+
+        <div class="hero-meta">
+          <span class="hero-chip" id="shop-address-short">📍 Surkhpur Road / Chhamb Road, Tanda, Gujrat</span>
+          <span class="hero-chip" id="shop-badge">Wholesale Rates • Free Color Scheme</span>
+        </div>
+
+        <div class="hero-actions">
+          <a id="hero-wa-1" class="btn-wa-hero" href="https://wa.me/923126287197" target="_blank" rel="noopener noreferrer">WhatsApp: 0312-6287197</a>
+          <a id="hero-wa-2" class="btn-wa-hero" href="https://wa.me/923095049000" target="_blank" rel="noopener noreferrer">WhatsApp: 0309-5049000</a>
+          <a id="hero-call-1" class="btn-call-hero" href="tel:03126287197">Call Now</a>
+        </div>
+      </div>
+
+      <div class="shop-card-frame">
+        <img src="assets/brand/shop-card.jpg" alt="Malik Imtiaz Paint House — GM Paints & Hardware Store, Tanda Gujrat" />
+        <div class="shop-card-caption">
+          <span id="shop-city">TANDA, GUJRAT</span>
+          <span>Weather Sheet • 5-Year Warranty</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container urdu-banner-wrap">
+    <div class="urdu-banner">
+      <span class="spark">✦</span>
+      <span class="urdu-text" id="shop-urdu-tagline">اپنے گھر اور کاروبار کو دیں نئی شان اور پائیدار خوبصورتی، گارنٹی شدہ پینٹس کے ساتھ</span>
+      <span class="spark">✦</span>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="promo-strip">
+      <div class="promo-item">
+        <div class="promo-icon">🛡️</div>
+        <div>
+          <strong>Weather Sheet Rs. 7,000</strong>
+          <span>5-Year Warranty • Sun &amp; Rain Proof</span>
+        </div>
+      </div>
+      <div class="promo-item">
+        <div class="promo-icon">🎨</div>
+        <div>
+          <strong>Free Color Scheme</strong>
+          <span>Expert Shade Matching at Wholesale Rate</span>
+        </div>
+      </div>
+      <div class="promo-item">
+        <div class="promo-icon">🖌️</div>
+        <div>
+          <strong>Professional Painters</strong>
+          <span>Skilled Painters &amp; Complete Polish Range</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Paint Categories"></div>
+      <div class="search-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="search-input" class="search-input" type="search" placeholder="Search GM, White Home, Weather Sheet..." aria-label="Search paints" />
+      </div>
+    </div>
+
+    <div class="hint-bar">
+      <span>Click any paint or hardware item to check size, warranty, rate &amp; order on WhatsApp.</span>
+      <span id="item-count"></span>
+    </div>
+
+    <section id="featured-section" class="featured-grid"></section>
+
+    <div id="catalog-divider" class="section-divider">
+      <div class="divider-line"></div>
+      <div class="divider-pill">★ Complete Paints, Polish &amp; Hardware Range ★</div>
+      <div class="divider-line"></div>
+    </div>
+
+    <section id="items-section" class="items-grid"></section>
+    <div id="empty-state" class="empty-state" style="display:none;">No matching paint or hardware items found.</div>
+
+    <section class="guarantee-bar">
+      <span class="guarantee-badge" id="shop-guarantee-en">5-Year Weather Sheet Warranty • Free Color Scheme</span>
+      <div class="guarantee-urdu">
+        <span class="urdu-text" id="shop-guarantee-ur">ویدر شیٹ کی 5 سالہ گارنٹی • کلر اسکیم فری کروائیں • پروفیشنل پینٹرز کی خدمات دستیاب</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-card">
+          <div class="footer-label">Contact &amp; WhatsApp Orders</div>
+          <div class="footer-phones">
+            <a id="footer-phone-1" class="footer-phone-btn" href="tel:03126287197">📞 <span id="f-p1-txt">0312-6287197</span></a>
+            <a id="footer-phone-2" class="footer-phone-btn" href="tel:03095049000">📞 <span id="f-p2-txt">0309-5049000</span></a>
+          </div>
+          <div style="font-size:13px;color:#cbd5e1;" id="footer-prop">Proprietor: Malik Imtiaz / Hussain • Wholesale &amp; Retail</div>
+        </div>
+
+        <div class="footer-card">
+          <div class="footer-label">Store Address</div>
+          <div class="footer-addr" id="footer-address">Surkhpur Road / Chhamb Road, Near Lari Adda, Tanda, Gujrat</div>
+          <div class="footer-addr urdu-text" id="footer-address-urdu">سرخ پور روڈ / چھمب روڈ نزد لاری اڈا، ٹانڈہ گجرات</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>Malik Imtiaz Paint House &amp; Hardware Store — GM Paint • White Home</div>
+        <div>Name of Trust (جو نام ہے اعتماد کا)</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ITEM DETAILS MODAL -->
+  <div id="item-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <div class="modal-category" id="modal-category"></div>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <div class="modal-urdu urdu-text" id="modal-urdu-title"></div>
+        </div>
+        <button class="close-btn" id="modal-close" type="button" aria-label="Close item details">×</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-image-box">
+          <img id="modal-img" src="" alt="" />
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box highlight">
+            <div class="stat-label">Price / Rate</div>
+            <div class="stat-value" id="modal-price"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Brand</div>
+            <div class="stat-value" id="modal-brand"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Pack Size</div>
+            <div class="stat-value" id="modal-pack"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Finish / Status</div>
+            <div class="stat-value" id="modal-finish"></div>
+          </div>
+        </div>
+
+        <p class="modal-desc" id="modal-desc"></p>
+
+        <div id="modal-highlights-wrap" class="detail-section" style="display:none;">
+          <h4>Key Features &amp; Warranty</h4>
+          <ul id="modal-highlights-list" class="detail-list"></ul>
+        </div>
+
+        <div class="modal-actions">
+          <a id="modal-wa-1" class="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp 0312-6287197</a>
+          <a id="modal-wa-2" class="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp 0309-5049000</a>
+          <a id="modal-call-1" class="btn-call" href="tel:03126287197">Call 0312-6287197</a>
+          <a id="modal-call-2" class="btn-call" href="tel:03095049000">Call 0309-5049000</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/paint-data.js"></script>
+  <script>
+    (function () {
+      const STORAGE_KEY = 'gm_paint_house_catalog_override_v1';
+
+      function loadCatalog() {
+        try {
+          const saved = localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (parsed && Array.isArray(parsed.items)) return parsed;
+          }
+        } catch (err) {
+          console.warn('Could not read saved catalog override:', err);
+        }
+        return window.DEFAULT_PAINT_CATALOG;
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      const catalog = loadCatalog();
+      const shop = catalog.shop || {};
+      const visibleItems = (catalog.items || []).filter((item) => item.visible !== false);
+
+      document.getElementById('shop-name').textContent = shop.name || 'MALIK IMTIAZ PAINT HOUSE';
+      document.getElementById('shop-urdu-name').textContent = shop.urduName || 'ملک امتیاز پینٹ ہاؤس اینڈ ہارڈویئر سٹور';
+      document.getElementById('shop-subtitle').textContent = shop.subtitle || 'GM Paints • White Home • Bright One';
+      document.getElementById('shop-city').textContent = shop.city || 'TANDA, GUJRAT';
+      document.getElementById('shop-badge').textContent = shop.badge || 'Wholesale Rates • Free Color Scheme';
+      document.getElementById('shop-urdu-tagline').textContent = shop.urduTagline || '';
+      document.getElementById('shop-guarantee-en').textContent = shop.guaranteeEnglish || '';
+      document.getElementById('shop-guarantee-ur').textContent = shop.guaranteeUrdu || '';
+      document.getElementById('shop-address-short').textContent = '📍 ' + (shop.address || 'Surkhpur Road, Tanda, Gujrat');
+      document.getElementById('footer-address').textContent = shop.address || '';
+      document.getElementById('footer-address-urdu').textContent = shop.addressUrdu || '';
+      document.getElementById('footer-prop').textContent = 'Proprietor: ' + (shop.proprietor || 'Malik Imtiaz') + ' • Wholesale & Retail';
+
+      const p1 = shop.phone1 || '0312-6287197';
+      const p2 = shop.phone2 || '0309-5049000';
+      const d1 = p1.replace(/[^0-9]/g, '');
+      const d2 = p2.replace(/[^0-9]/g, '');
+      const w1 = (shop.whatsapp1 || '923126287197').replace(/[^0-9]/g, '');
+      const w2 = (shop.whatsapp2 || '923095049000').replace(/[^0-9]/g, '');
+
+      document.getElementById('hero-wa-1').href = 'https://wa.me/' + w1;
+      document.getElementById('hero-wa-1').textContent = 'WhatsApp: ' + p1;
+      document.getElementById('hero-wa-2').href = 'https://wa.me/' + w2;
+      document.getElementById('hero-wa-2').textContent = 'WhatsApp: ' + p2;
+      document.getElementById('hero-call-1').href = 'tel:' + d1;
+
+      document.getElementById('footer-phone-1').href = 'tel:' + d1;
+      document.getElementById('f-p1-txt').textContent = p1;
+      document.getElementById('footer-phone-2').href = 'tel:' + d2;
+      document.getElementById('f-p2-txt').textContent = p2;
+
+      const categories = ['All Paints', ...Array.from(new Set(visibleItems.map((i) => i.category).filter(Boolean)))];
+      let activeCategory = 'All Paints';
+      let searchQuery = '';
+
+      const filterTabsEl = document.getElementById('filter-tabs');
+      const featuredEl = document.getElementById('featured-section');
+      const itemsEl = document.getElementById('items-section');
+      const dividerEl = document.getElementById('catalog-divider');
+      const emptyEl = document.getElementById('empty-state');
+      const countEl = document.getElementById('item-count');
+
+      function renderTabs() {
+        filterTabsEl.innerHTML = categories
+          .map((cat) => `<button type="button" class="filter-btn ${cat === activeCategory ? 'active' : ''}" data-cat="${escapeHtml(cat)}">${escapeHtml(cat)}</button>`)
+          .join('');
+        filterTabsEl.querySelectorAll('.filter-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeCategory = btn.getAttribute('data-cat');
+            renderTabs();
+            renderItems();
+          });
+        });
+      }
+
+      function matchesFilter(item) {
+        const catMatch = activeCategory === 'All Paints' || item.category === activeCategory;
+        if (!catMatch) return false;
+        if (!searchQuery) return true;
+        const hay = [item.title, item.urduTitle, item.category, item.brand, item.packSize, item.description, ...(item.tags || [])]
+          .join(' ')
+          .toLowerCase();
+        return hay.includes(searchQuery);
+      }
+
+      function renderCard(item, isFeatured) {
+        return `
+          <button type="button" class="paint-card ${isFeatured ? 'featured-card' : ''}" data-item-id="${escapeHtml(item.id)}">
+            <div class="card-image-wrap">
+              <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy" />
+              ${item.badge ? `<span class="card-badge-float">${escapeHtml(item.badge)}</span>` : ''}
+              ${item.brand ? `<span class="card-brand-float">${escapeHtml(item.brand)}</span>` : ''}
+            </div>
+            <div class="card-content">
+              <div>
+                <div class="card-cat">${escapeHtml(item.category)}</div>
+                <div class="item-title">${escapeHtml(item.title)}</div>
+                ${item.urduTitle ? `<div class="item-urdu-title urdu-text">${escapeHtml(item.urduTitle)}</div>` : ''}
+              </div>
+              <div class="tech-pills">
+                ${(item.tags || []).slice(0, 4).map((t) => `<span class="tech-pill">${escapeHtml(t)}</span>`).join('')}
+              </div>
+              <div class="card-meta-footer">
+                <div class="meta-pills">
+                  <span class="price-pill">${escapeHtml(item.price || 'Wholesale Rate')}</span>
+                  ${item.packSize ? `<span class="pack-pill">${escapeHtml(item.packSize)}</span>` : ''}
+                </div>
+                <span class="click-cta">Details →</span>
+              </div>
+            </div>
+          </button>
+        `;
+      }
+
+      function renderItems() {
+        const filtered = visibleItems.filter(matchesFilter);
+        const featured = filtered.filter((i) => i.featured);
+        const standard = filtered.filter((i) => !i.featured);
+
+        countEl.textContent = `Showing ${filtered.length} of ${visibleItems.length} items`;
+
+        if (featured.length > 0) {
+          featuredEl.style.display = 'grid';
+          featuredEl.innerHTML = featured.map((i) => renderCard(i, true)).join('');
+        } else {
+          featuredEl.style.display = 'none';
+          featuredEl.innerHTML = '';
+        }
+
+        if (standard.length > 0) {
+          dividerEl.style.display = featured.length > 0 ? 'flex' : 'none';
+          itemsEl.style.display = 'grid';
+          itemsEl.innerHTML = standard.map((i) => renderCard(i, false)).join('');
+        } else {
+          dividerEl.style.display = 'none';
+          itemsEl.style.display = 'none';
+          itemsEl.innerHTML = '';
+        }
+
+        emptyEl.style.display = filtered.length === 0 ? 'block' : 'none';
+
+        document.querySelectorAll('[data-item-id]').forEach((card) => {
+          card.addEventListener('click', () => {
+            const id = card.getAttribute('data-item-id');
+            const item = visibleItems.find((i) => i.id === id);
+            if (item) openModal(item);
+          });
+        });
+      }
+
+      const modalEl = document.getElementById('item-modal');
+      const modalCloseBtn = document.getElementById('modal-close');
+
+      function openModal(item) {
+        document.getElementById('modal-img').src = item.image || '';
+        document.getElementById('modal-img').alt = item.title || '';
+        document.getElementById('modal-category').textContent = item.category || '';
+        document.getElementById('modal-title').textContent = item.title || '';
+        document.getElementById('modal-urdu-title').textContent = item.urduTitle || '';
+        document.getElementById('modal-price').textContent = item.price || 'Wholesale Rate';
+        document.getElementById('modal-brand').textContent = item.brand || 'GM Paints';
+        document.getElementById('modal-pack').textContent = item.packSize || 'Drum / Gallon';
+        document.getElementById('modal-finish').textContent = item.finish || item.availability || 'In Stock';
+        document.getElementById('modal-desc').textContent = item.description || '';
+
+        const hlWrap = document.getElementById('modal-highlights-wrap');
+        const hlList = document.getElementById('modal-highlights-list');
+        if (item.highlights && item.highlights.length > 0) {
+          hlWrap.style.display = 'block';
+          hlList.innerHTML = item.highlights
+            .map((h) => `<li><span class="check-icon">✓</span><span>${escapeHtml(h)}</span></li>`)
+            .join('');
+        } else {
+          hlWrap.style.display = 'none';
+          hlList.innerHTML = '';
+        }
+
+        const waMsg = encodeURIComponent(
+          `Assalam-o-Alaikum Malik Imtiaz Paint House Tanda, please share rate & shade details for "${item.title}" (${item.packSize || ''}).`
+        );
+        document.getElementById('modal-wa-1').href = `https://wa.me/${w1}?text=${waMsg}`;
+        document.getElementById('modal-wa-1').textContent = `WhatsApp (${p1})`;
+        document.getElementById('modal-wa-2').href = `https://wa.me/${w2}?text=${waMsg}`;
+        document.getElementById('modal-wa-2').textContent = `WhatsApp (${p2})`;
+        document.getElementById('modal-call-1').href = 'tel:' + d1;
+        document.getElementById('modal-call-1').textContent = 'Call ' + p1;
+        document.getElementById('modal-call-2').href = 'tel:' + d2;
+        document.getElementById('modal-call-2').textContent = 'Call ' + p2;
+
+        modalEl.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        modalEl.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      modalCloseBtn.addEventListener('click', closeModal);
+      modalEl.addEventListener('click', (e) => {
+        if (e.target === modalEl) closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modalEl.classList.contains('open')) closeModal();
+      });
+
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        searchQuery = e.target.value.trim().toLowerCase();
+        renderItems();
+      });
+
+      renderTabs();
+      renderItems();
+    })();
+  </script>
+</body>
+</html>
